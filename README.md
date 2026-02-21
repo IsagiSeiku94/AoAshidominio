@@ -1,0 +1,2 @@
+# AoAshidominio
+Script termux
